@@ -31,7 +31,7 @@ Each image represents a cropped license plate, and its corresponding annotation 
 
 The dataset was prepared using Roboflow:
 
-[License Plate Project – Roboflow](https://app.roboflow.com/cells-iqa2a/licence-plat-project)
+[License Plate Project – Roboflow](https://app.roboflow.com/cells-iqa2a/dz-plateobb/)
 
 ## Intended Use
 
